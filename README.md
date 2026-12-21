@@ -4,3 +4,4 @@
 2. rom.bin
 
 HackMD:
+https://hackmd.io/@tJPwLv4oRC6SUgCjyX-oLA/SyXbgYNpGx
